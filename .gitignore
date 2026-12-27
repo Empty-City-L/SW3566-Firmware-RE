@@ -1,0 +1,25 @@
+# Build outputs and locally generated analysis artifacts
+/build/
+/analysis/
+/logs/
+/reconstructed_project/build/
+**/__pycache__/
+*.pyc
+*.o
+*.obj
+*.elf
+*.bin
+*.map
+*.raw
+*.zip
+*.exe
+*.dll
+*.so
+*.a
+sdkconfig.old
+
+# Local-only vendor image/toolchain and caches
+/original/
+/toolchain/
+*.log
+.env*
